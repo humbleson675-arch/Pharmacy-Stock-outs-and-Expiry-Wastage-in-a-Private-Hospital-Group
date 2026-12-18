@@ -1,0 +1,255 @@
+product_id,product_name,generic_name,category,dosage_form,strength,essential_flag,unit_cost_kes,unit_price_kes,shelf_life_months,storage_condition,origin,pack_size,primary_supplier_id,secondary_supplier_id
+P0001,Paracetamol 500mg Tablet,Paracetamol,Analgesics & Anti-Inflammatories,Tablet,500mg,Y,1.13,1.61,24.0,Ambient,Local,100,S06,S10
+P0002,Paracetamol 120mg/5ml Syrup,Paracetamol,Analgesics & Anti-Inflammatories,Syrup,120mg/5ml,Y,90.22,126.06,24.0,Ambient,Local,12,S02,S04
+P0003,Paracetamol 250mg/5ml Syrup,Paracetamol,Analgesics & Anti-Inflammatories,Syrup,250mg/5ml,Y,137.04,200.76,18.0,Ambient,Local,12,S05,S01
+P0004,Paracetamol 125mg Suppository,Paracetamol,Analgesics & Anti-Inflammatories,Suppository,125mg,Y,30.91,48.28,24.0,Ambient,Imported,10,S09,S12
+P0005,Paracetamol 250mg Suppository,Paracetamol,Analgesics & Anti-Inflammatories,Suppository,250mg,Y,51.02,81.27,24.0,Ambient,Imported,10,S12,S09
+P0006,Ibuprofen 200mg Tablet,Ibuprofen,Analgesics & Anti-Inflammatories,Tablet,200mg,Y,1.57,2.24,24.0,Ambient,Local,100,S04,S06
+P0007,Ibuprofen 400mg Tablet,Ibuprofen,Analgesics & Anti-Inflammatories,Tablet,400mg,Y,2.41,3.47,36.0,Ambient,Imported,100,S12,S09
+P0008,Ibuprofen 600mg Tablet,Ibuprofen,Analgesics & Anti-Inflammatories,Tablet,600mg,Y,3.13,4.68,36.0,Ambient,Local,100,S01,S06
+P0009,Ibuprofen 100mg/5ml Suspension,Ibuprofen,Analgesics & Anti-Inflammatories,Suspension,100mg/5ml,Y,106.64,150.51,18.0,Ambient,Local,12,S03,S06
+P0010,Diclofenac 25mg Tablet,Diclofenac,Analgesics & Anti-Inflammatories,Tablet,25mg,Y,1.97,2.81,24.0,Ambient,Local,100,S08,S07
+P0011,Diclofenac 50mg Tablet,Diclofenac,Analgesics & Anti-Inflammatories,Tablet,50mg,Y,3.06,4.75,36.0,Ambient,Local,100,S02,S05
+P0012,Diclofenac 75mg/3ml Injection,Diclofenac,Analgesics & Anti-Inflammatories,Injection,75mg/3ml,N,27.54,39.86,36.0,Ambient,Local,10,S05,S02
+P0013,Diclofenac 1% Gel,Diclofenac,Analgesics & Anti-Inflammatories,Gel,1%,Y,160.33,243.39,24.0,Ambient,Local,12,S05,S08
+P0014,Tramadol 50mg Capsule,Tramadol,Analgesics & Anti-Inflammatories,Capsule,50mg,N,8.59,12.89,36.0,Ambient,Local,100,S02,S10
+P0015,Tramadol 100mg/2ml Injection,Tramadol,Analgesics & Anti-Inflammatories,Injection,100mg/2ml,Y,44.78,69.86,36.0,Ambient,Local,10,S06,S05
+P0016,Aspirin 75mg Tablet,Aspirin,Analgesics & Anti-Inflammatories,Tablet,75mg,N,1.03,1.64,36.0,Ambient,Local,100,S05,S03
+P0017,Aspirin 300mg Tablet,Aspirin,Analgesics & Anti-Inflammatories,Tablet,300mg,Y,1.56,2.39,36.0,Ambient,Local,100,S01,S03
+P0018,Naproxen 250mg Tablet,Naproxen,Analgesics & Anti-Inflammatories,Tablet,250mg,N,3.1,4.09,36.0,Ambient,Local,100,S05,S08
+P0019,Naproxen 500mg Tablet,Naproxen,Analgesics & Anti-Inflammatories,Tablet,500mg,N,4.28,6.79,36.0,Ambient,Imported,100,S09,S12
+P0020,Amoxicillin 250mg Capsule,Amoxicillin,Antibiotics,Capsule,250mg,Y,4.27,5.64,36.0,Ambient,Local,100,S04,S05
+P0021,Amoxicillin 500mg Capsule,Amoxicillin,Antibiotics,Capsule,500mg,Y,6.17,8.79,36.0,Ambient,Local,100,S10,S01
+P0022,Amoxicillin 125mg/5ml Suspension,Amoxicillin,Antibiotics,Suspension,125mg/5ml,Y,111.02,171.08,24.0,Ambient,Local,12,S01,S07
+P0023,Amoxicillin 250mg/5ml Suspension,Amoxicillin,Antibiotics,Suspension,250mg/5ml,Y,169.34,237.66,24.0,Ambient,Local,12,S04,S01
+P0024,Amoxicillin 125mg Dispersible Tablet,Amoxicillin,Antibiotics,Dispersible Tablet,125mg,N,4.96,7.66,36.0,Ambient,Local,100,S06,S02
+P0025,Amoxicillin 250mg Dispersible Tablet,Amoxicillin,Antibiotics,Dispersible Tablet,250mg,N,8.3,11.45,24.0,Ambient,Local,100,S05,S10
+P0026,Amoxicillin-Clavulanate 375mg Tablet,Amoxicillin-Clavulanate,Antibiotics,Tablet,375mg,Y,39.51,49.58,24.0,Ambient,Local,100,S10,S07
+P0027,Amoxicillin-Clavulanate 625mg Tablet,Amoxicillin-Clavulanate,Antibiotics,Tablet,625mg,N,58.44,85.53,24.0,Ambient,Local,100,S06,S04
+P0028,Amoxicillin-Clavulanate 1g Tablet,Amoxicillin-Clavulanate,Antibiotics,Tablet,1g,N,76.58,121.36,36.0,Ambient,Local,100,S01,S07
+P0029,Amoxicillin-Clavulanate 156mg/5ml Suspension,Amoxicillin-Clavulanate,Antibiotics,Suspension,156mg/5ml,Y,395.67,586.62,24.0,Ambient,Local,12,S08,S10
+P0030,Amoxicillin-Clavulanate 228mg/5ml Suspension,Amoxicillin-Clavulanate,Antibiotics,Suspension,228mg/5ml,N,606.88,859.07,18.0,Ambient,Local,12,S07,S01
+P0031,Azithromycin 250mg Tablet,Azithromycin,Antibiotics,Tablet,250mg,Y,42.93,54.93,36.0,Ambient,Local,100,S06,S07
+P0032,Azithromycin 500mg Tablet,Azithromycin,Antibiotics,Tablet,500mg,N,58.63,85.31,36.0,Ambient,Imported,100,S09,S12
+P0033,Azithromycin 200mg/5ml Suspension,Azithromycin,Antibiotics,Suspension,200mg/5ml,N,315.5,416.1,18.0,Ambient,Local,12,S10,S05
+P0034,Ciprofloxacin 250mg Tablet,Ciprofloxacin,Antibiotics,Tablet,250mg,Y,6.44,9.93,36.0,Ambient,Local,100,S10,S06
+P0035,Ciprofloxacin 500mg Tablet,Ciprofloxacin,Antibiotics,Tablet,500mg,Y,9.08,12.97,36.0,Ambient,Local,100,S07,S02
+P0036,Metronidazole 200mg Tablet,Metronidazole,Antibiotics,Tablet,200mg,Y,1.54,2.42,36.0,Ambient,Local,100,S01,S08
+P0037,Metronidazole 400mg Tablet,Metronidazole,Antibiotics,Tablet,400mg,Y,2.49,3.81,24.0,Ambient,Local,100,S08,S01
+P0038,Metronidazole 500mg/100ml Infusion,Metronidazole,Antibiotics,Infusion,500mg/100ml,Y,96.39,135.97,24.0,Ambient,Imported,12,S09,S12
+P0039,Metronidazole 200mg/5ml Suspension,Metronidazole,Antibiotics,Suspension,200mg/5ml,Y,123.43,162.73,18.0,Ambient,Imported,12,S09,S12
+P0040,Doxycycline 100mg Capsule,Doxycycline,Antibiotics,Capsule,100mg,N,3.71,5.22,24.0,Ambient,Local,100,S01,S10
+P0041,Cotrimoxazole 480mg Tablet,Cotrimoxazole,Antibiotics,Tablet,480mg,Y,1.5,1.89,36.0,Ambient,Local,100,S03,S10
+P0042,Cotrimoxazole 960mg Tablet,Cotrimoxazole,Antibiotics,Tablet,960mg,Y,2.34,3.35,24.0,Ambient,Local,100,S07,S02
+P0043,Cotrimoxazole 240mg/5ml Suspension,Cotrimoxazole,Antibiotics,Suspension,240mg/5ml,Y,89.84,125.67,24.0,Ambient,Local,12,S06,S02
+P0044,Ceftriaxone 250mg Injection,Ceftriaxone,Antibiotics,Injection,250mg,Y,58.24,76.36,36.0,Ambient,Local,10,S05,S02
+P0045,Ceftriaxone 500mg Injection,Ceftriaxone,Antibiotics,Injection,500mg,Y,85.22,120.48,36.0,Ambient,Local,10,S04,S08
+P0046,Ceftriaxone 1g Injection,Ceftriaxone,Antibiotics,Injection,1g,Y,115.86,166.1,36.0,Ambient,Local,10,S04,S05
+P0047,Gentamicin 40mg/ml 2ml Injection,Gentamicin,Antibiotics,Injection,40mg/ml 2ml,Y,23.11,36.6,36.0,Ambient,Local,10,S05,S04
+P0048,Gentamicin 80mg/2ml Injection,Gentamicin,Antibiotics,Injection,80mg/2ml,N,34.89,53.99,24.0,Ambient,Local,10,S08,S01
+P0049,Cefuroxime 250mg Tablet,Cefuroxime,Antibiotics,Tablet,250mg,Y,48.32,69.9,36.0,Ambient,Local,100,S02,S01
+P0050,Cefuroxime 500mg Tablet,Cefuroxime,Antibiotics,Tablet,500mg,N,73.01,98.43,36.0,Ambient,Imported,100,S09,S12
+P0051,Erythromycin 250mg Tablet,Erythromycin,Antibiotics,Tablet,250mg,N,7.26,10.78,24.0,Ambient,Local,100,S10,S08
+P0052,Erythromycin 500mg Tablet,Erythromycin,Antibiotics,Tablet,500mg,N,10.16,13.31,36.0,Ambient,Local,100,S06,S03
+P0053,Flucloxacillin 250mg Capsule,Flucloxacillin,Antibiotics,Capsule,250mg,N,11.16,16.47,24.0,Ambient,Local,100,S07,S03
+P0054,Flucloxacillin 500mg Capsule,Flucloxacillin,Antibiotics,Capsule,500mg,N,18.62,25.17,36.0,Ambient,Local,100,S04,S06
+P0055,Benzylpenicillin 1MU Injection,Benzylpenicillin,Antibiotics,Injection,1MU,Y,56.75,88.15,36.0,Ambient,Local,10,S03,S06
+P0056,Benzylpenicillin 5MU Injection,Benzylpenicillin,Antibiotics,Injection,5MU,Y,91.73,115.4,24.0,Ambient,Imported,10,S12,S09
+P0057,Clindamycin 150mg Capsule,Clindamycin,Antibiotics,Capsule,150mg,N,16.83,26.09,36.0,Ambient,Local,100,S05,S08
+P0058,Clindamycin 300mg Capsule,Clindamycin,Antibiotics,Capsule,300mg,N,29.15,42.71,36.0,Ambient,Local,100,S07,S08
+P0059,Nitrofurantoin 100mg Tablet,Nitrofurantoin,Antibiotics,Tablet,100mg,N,8.74,13.92,24.0,Ambient,Imported,100,S09,S12
+P0060,Cefalexin 250mg Capsule,Cefalexin,Antibiotics,Capsule,250mg,N,10.3,16.21,36.0,Ambient,Local,100,S02,S08
+P0061,Cefalexin 500mg Capsule,Cefalexin,Antibiotics,Capsule,500mg,Y,14.98,22.47,24.0,Ambient,Local,100,S07,S06
+P0062,Ampicillin 500mg Injection,Ampicillin,Antibiotics,Injection,500mg,N,33.78,51.32,24.0,Ambient,Local,10,S04,S10
+P0063,Ampicillin 1g Injection,Ampicillin,Antibiotics,Injection,1g,N,52.49,65.98,36.0,Ambient,Local,10,S05,S07
+P0064,Artemether-Lumefantrine 20/120mg Tablet,Artemether-Lumefantrine,Antimalarials,Tablet,20/120mg,Y,11.42,18.26,24.0,Ambient,Imported,100,S09,S12
+P0065,Artemether-Lumefantrine 40/240mg Tablet,Artemether-Lumefantrine,Antimalarials,Tablet,40/240mg,Y,18.95,24.52,36.0,Ambient,Imported,100,S09,S12
+P0066,Artemether-Lumefantrine 60/360mg Tablet,Artemether-Lumefantrine,Antimalarials,Tablet,60/360mg,Y,25.59,34.69,36.0,Ambient,Local,100,S06,S02
+P0067,Artemether-Lumefantrine 80/480mg Tablet,Artemether-Lumefantrine,Antimalarials,Tablet,80/480mg,Y,32.2,44.58,24.0,Ambient,Local,100,S04,S06
+P0068,Artesunate 60mg Injection,Artesunate,Antimalarials,Injection,60mg,N,678.77,892.05,24.0,Ambient,Local,10,S03,S02
+P0069,Artesunate 120mg Injection,Artesunate,Antimalarials,Injection,120mg,Y,1033.54,1435.48,36.0,Ambient,Local,10,S08,S03
+P0070,Quinine 300mg Tablet,Quinine,Antimalarials,Tablet,300mg,Y,9.41,13.54,36.0,Ambient,Local,100,S04,S05
+P0071,Quinine 300mg/ml 2ml Injection,Quinine,Antimalarials,Injection,300mg/ml 2ml,N,81.79,119.23,24.0,Ambient,Local,10,S05,S08
+P0072,Quinine 600mg/2ml Injection,Quinine,Antimalarials,Injection,600mg/2ml,N,132.87,189.99,36.0,Ambient,Local,10,S08,S10
+P0073,Sulfadoxine-Pyrimethamine 500/25mg Tablet,Sulfadoxine-Pyrimethamine,Antimalarials,Tablet,500/25mg,Y,4.87,6.18,24.0,Ambient,Local,100,S01,S06
+P0074,Dihydroartemisinin-Piperaquine 20/160mg Tablet,Dihydroartemisinin-Piperaquine,Antimalarials,Tablet,20/160mg,Y,35.72,47.42,36.0,Ambient,Local,100,S05,S02
+P0075,Dihydroartemisinin-Piperaquine 40/320mg Tablet,Dihydroartemisinin-Piperaquine,Antimalarials,Tablet,40/320mg,N,57.39,79.75,36.0,Ambient,Local,100,S01,S06
+P0076,Artesunate 50mg Suppository,Artesunate,Antimalarials,Suppository,50mg,N,150.1,205.68,24.0,Ambient,Local,10,S08,S06
+P0077,Artesunate 200mg Suppository,Artesunate,Antimalarials,Suppository,200mg,N,212.65,326.21,24.0,Ambient,Local,10,S02,S08
+P0078,Amlodipine 5mg Tablet,Amlodipine,Cardiovascular,Tablet,5mg,Y,2.38,3.1,24.0,Ambient,Local,100,S10,S07
+P0079,Amlodipine 10mg Tablet,Amlodipine,Cardiovascular,Tablet,10mg,Y,4.15,6.4,36.0,Ambient,Local,100,S06,S08
+P0080,Enalapril 5mg Tablet,Enalapril,Cardiovascular,Tablet,5mg,Y,1.97,2.58,36.0,Ambient,Imported,100,S09,S12
+P0081,Enalapril 10mg Tablet,Enalapril,Cardiovascular,Tablet,10mg,Y,3.04,3.95,36.0,Ambient,Local,100,S02,S06
+P0082,Enalapril 20mg Tablet,Enalapril,Cardiovascular,Tablet,20mg,Y,3.93,5.65,36.0,Ambient,Local,100,S02,S01
+P0083,Losartan 50mg Tablet,Losartan,Cardiovascular,Tablet,50mg,Y,6.08,9.63,36.0,Ambient,Local,100,S10,S03
+P0084,Losartan 100mg Tablet,Losartan,Cardiovascular,Tablet,100mg,Y,9.36,14.36,36.0,Ambient,Local,100,S04,S07
+P0085,Hydrochlorothiazide 25mg Tablet,Hydrochlorothiazide,Cardiovascular,Tablet,25mg,Y,1.42,2.14,36.0,Ambient,Local,100,S06,S04
+P0086,Atenolol 50mg Tablet,Atenolol,Cardiovascular,Tablet,50mg,Y,2.02,2.99,24.0,Ambient,Local,100,S05,S06
+P0087,Atenolol 100mg Tablet,Atenolol,Cardiovascular,Tablet,100mg,Y,2.93,4.03,36.0,Ambient,Local,100,S01,S06
+P0088,Nifedipine 10mg Tablet,Nifedipine,Cardiovascular,Tablet,10mg,Y,2.85,4.17,36.0,Ambient,Local,100,S03,S06
+P0089,Nifedipine 20mg Tablet,Nifedipine,Cardiovascular,Tablet,20mg,N,4.98,7.58,36.0,Ambient,Local,100,S08,S05
+P0090,Furosemide 40mg Tablet,Furosemide,Cardiovascular,Tablet,40mg,Y,1.14,1.64,24.0,Ambient,Local,100,S08,S02
+P0091,Furosemide 20mg/2ml Injection,Furosemide,Cardiovascular,Injection,20mg/2ml,Y,23.11,34.58,24.0,Ambient,Imported,10,S09,S12
+P0092,Atorvastatin 10mg Tablet,Atorvastatin,Cardiovascular,Tablet,10mg,Y,8.44,12.12,36.0,Ambient,Imported,100,S09,S12
+P0093,Atorvastatin 20mg Tablet,Atorvastatin,Cardiovascular,Tablet,20mg,N,12.62,17.92,36.0,Ambient,Imported,100,S12,S09
+P0094,Atorvastatin 40mg Tablet,Atorvastatin,Cardiovascular,Tablet,40mg,Y,15.65,20.21,36.0,Ambient,Local,100,S05,S08
+P0095,Digoxin 0.25mg Tablet,Digoxin,Cardiovascular,Tablet,0.25mg,N,6.39,9.84,36.0,Ambient,Imported,100,S09,S12
+P0096,Carvedilol 6.25mg Tablet,Carvedilol,Cardiovascular,Tablet,6.25mg,Y,7.35,9.37,24.0,Ambient,Local,100,S03,S08
+P0097,Carvedilol 12.5mg Tablet,Carvedilol,Cardiovascular,Tablet,12.5mg,Y,11.39,16.88,24.0,Ambient,Local,100,S02,S07
+P0098,Spironolactone 25mg Tablet,Spironolactone,Cardiovascular,Tablet,25mg,Y,3.89,6.1,36.0,Ambient,Local,100,S07,S01
+P0099,Spironolactone 100mg Tablet,Spironolactone,Cardiovascular,Tablet,100mg,Y,6.36,8.39,36.0,Ambient,Local,100,S10,S01
+P0100,Warfarin 1mg Tablet,Warfarin,Cardiovascular,Tablet,1mg,Y,4.78,7.29,36.0,Ambient,Local,100,S02,S01
+P0101,Warfarin 5mg Tablet,Warfarin,Cardiovascular,Tablet,5mg,Y,8.16,11.46,36.0,Ambient,Local,100,S01,S02
+P0102,Bisoprolol 2.5mg Tablet,Bisoprolol,Cardiovascular,Tablet,2.5mg,Y,6.15,9.49,36.0,Ambient,Imported,100,S09,S12
+P0103,Bisoprolol 5mg Tablet,Bisoprolol,Cardiovascular,Tablet,5mg,Y,8.95,12.9,36.0,Ambient,Local,100,S06,S03
+P0104,Captopril 25mg Tablet,Captopril,Cardiovascular,Tablet,25mg,N,2.87,3.71,36.0,Ambient,Local,100,S01,S02
+P0105,Methyldopa 250mg Tablet,Methyldopa,Cardiovascular,Tablet,250mg,Y,3.04,4.38,36.0,Ambient,Local,100,S08,S01
+P0106,Simvastatin 20mg Tablet,Simvastatin,Cardiovascular,Tablet,20mg,Y,6.17,9.71,36.0,Ambient,Local,100,S01,S03
+P0107,Simvastatin 40mg Tablet,Simvastatin,Cardiovascular,Tablet,40mg,Y,9.82,14.15,24.0,Ambient,Local,100,S08,S01
+P0108,Metformin 500mg Tablet,Metformin,Antidiabetics,Tablet,500mg,Y,1.78,2.26,36.0,Ambient,Local,100,S04,S03
+P0109,Metformin 850mg Tablet,Metformin,Antidiabetics,Tablet,850mg,Y,2.89,4.18,36.0,Ambient,Imported,100,S12,S09
+P0110,Metformin 1000mg Tablet,Metformin,Antidiabetics,Tablet,1000mg,Y,3.56,5.21,36.0,Ambient,Local,100,S04,S05
+P0111,Glibenclamide 5mg Tablet,Glibenclamide,Antidiabetics,Tablet,5mg,Y,1.58,2.39,36.0,Ambient,Local,100,S01,S07
+P0112,Gliclazide 80mg Tablet,Gliclazide,Antidiabetics,Tablet,80mg,Y,4.7,5.9,24.0,Ambient,Local,100,S08,S01
+P0113,Glimepiride 1mg Tablet,Glimepiride,Antidiabetics,Tablet,1mg,N,6.28,8.66,36.0,Ambient,Local,100,S04,S01
+P0114,Glimepiride 2mg Tablet,Glimepiride,Antidiabetics,Tablet,2mg,Y,9.59,12.31,36.0,Ambient,Local,100,S05,S10
+P0115,Insulin Human Soluble 100IU/ml 10ml Injection,Insulin Human Soluble,Antidiabetics,Injection,100IU/ml 10ml,N,838.94,1109.27,24.0,Cold chain,Imported,10,S11,S01
+P0116,Insulin Isophane (NPH) 100IU/ml 10ml Injection,Insulin Isophane (NPH),Antidiabetics,Injection,100IU/ml 10ml,Y,826.31,1153.5,24.0,Cold chain,Imported,10,S11,S01
+P0117,Insulin Premix 30/70 100IU/ml 10ml Injection,Insulin Premix 30/70,Antidiabetics,Injection,100IU/ml 10ml,Y,768.58,1073.58,24.0,Cold chain,Imported,10,S11,S01
+P0118,Pioglitazone 15mg Tablet,Pioglitazone,Antidiabetics,Tablet,15mg,Y,9.07,14.33,36.0,Ambient,Local,100,S08,S02
+P0119,Pioglitazone 30mg Tablet,Pioglitazone,Antidiabetics,Tablet,30mg,Y,14.3,20.91,36.0,Ambient,Local,100,S07,S08
+P0120,Salbutamol 100mcg Inhaler,Salbutamol,Respiratory & Allergy,Inhaler,100mcg,Y,319.4,471.2,24.0,Ambient,Local,10,S02,S03
+P0121,Salbutamol 2mg Tablet,Salbutamol,Respiratory & Allergy,Tablet,2mg,Y,1.11,1.68,24.0,Ambient,Local,100,S05,S08
+P0122,Salbutamol 4mg Tablet,Salbutamol,Respiratory & Allergy,Tablet,4mg,Y,1.82,2.47,36.0,Ambient,Local,100,S04,S07
+P0123,Salbutamol 2.5mg/2.5ml Nebuliser Solution,Salbutamol,Respiratory & Allergy,Nebuliser Solution,2.5mg/2.5ml,Y,41.79,62.8,36.0,Ambient,Local,20,S02,S03
+P0124,Salbutamol 5mg/2.5ml Nebuliser Solution,Salbutamol,Respiratory & Allergy,Nebuliser Solution,5mg/2.5ml,N,75.12,119.52,24.0,Ambient,Local,20,S01,S04
+P0125,Beclometasone 100mcg Inhaler,Beclometasone,Respiratory & Allergy,Inhaler,100mcg,Y,648.88,828.83,24.0,Ambient,Local,10,S01,S05
+P0126,Beclometasone 250mcg Inhaler,Beclometasone,Respiratory & Allergy,Inhaler,250mcg,N,1049.3,1505.53,24.0,Ambient,Local,10,S10,S04
+P0127,Prednisolone 5mg Tablet,Prednisolone,Respiratory & Allergy,Tablet,5mg,N,1.53,1.93,24.0,Ambient,Local,100,S01,S02
+P0128,Prednisolone 20mg Tablet,Prednisolone,Respiratory & Allergy,Tablet,20mg,Y,2.22,3.17,36.0,Ambient,Local,100,S05,S01
+P0129,Montelukast 4mg Tablet,Montelukast,Respiratory & Allergy,Tablet,4mg,Y,14.62,21.75,36.0,Ambient,Local,100,S04,S01
+P0130,Montelukast 5mg Tablet,Montelukast,Respiratory & Allergy,Tablet,5mg,N,21.23,31.93,24.0,Ambient,Local,100,S01,S06
+P0131,Montelukast 10mg Tablet,Montelukast,Respiratory & Allergy,Tablet,10mg,N,27.76,41.78,24.0,Ambient,Local,100,S03,S08
+P0132,Cetirizine 10mg Tablet,Cetirizine,Respiratory & Allergy,Tablet,10mg,Y,1.57,2.28,36.0,Ambient,Local,100,S04,S10
+P0133,Chlorphenamine 4mg Tablet,Chlorphenamine,Respiratory & Allergy,Tablet,4mg,Y,0.85,1.15,24.0,Ambient,Local,100,S02,S08
+P0134,Loratadine 10mg Tablet,Loratadine,Respiratory & Allergy,Tablet,10mg,Y,2.36,3.06,24.0,Ambient,Local,100,S08,S02
+P0135,Dextromethorphan 15mg/5ml Syrup,Dextromethorphan,Respiratory & Allergy,Syrup,15mg/5ml,Y,132.98,173.39,24.0,Ambient,Imported,12,S12,S09
+P0136,Ambroxol 15mg/5ml Syrup,Ambroxol,Respiratory & Allergy,Syrup,15mg/5ml,Y,138.58,198.18,18.0,Ambient,Local,12,S06,S03
+P0137,Ambroxol 30mg/5ml Syrup,Ambroxol,Respiratory & Allergy,Syrup,30mg/5ml,Y,200.39,273.25,18.0,Ambient,Local,12,S04,S01
+P0138,Hydrocortisone 100mg Injection,Hydrocortisone,Respiratory & Allergy,Injection,100mg,Y,89.58,138.43,36.0,Ambient,Imported,10,S09,S12
+P0139,Dexamethasone 4mg/ml Injection,Dexamethasone,Respiratory & Allergy,Injection,4mg/ml,Y,29.18,45.35,24.0,Ambient,Imported,10,S09,S12
+P0140,Salbutamol 2mg/5ml Syrup,Salbutamol,Respiratory & Allergy,Syrup,2mg/5ml,N,93.83,122.89,18.0,Ambient,Local,12,S07,S10
+P0141,Ipratropium 250mcg/ml Nebuliser Solution,Ipratropium,Respiratory & Allergy,Nebuliser Solution,250mcg/ml,Y,112.84,162.21,24.0,Ambient,Local,20,S01,S03
+P0142,Omeprazole 20mg Capsule,Omeprazole,Gastrointestinal,Capsule,20mg,Y,4.14,5.7,24.0,Ambient,Local,100,S03,S10
+P0143,Omeprazole 40mg Capsule,Omeprazole,Gastrointestinal,Capsule,40mg,Y,6.66,9.35,36.0,Ambient,Local,100,S08,S01
+P0144,Omeprazole 40mg Injection,Omeprazole,Gastrointestinal,Injection,40mg,N,205.63,265.38,24.0,Ambient,Local,10,S06,S10
+P0145,Famotidine 20mg Tablet,Famotidine,Gastrointestinal,Tablet,20mg,Y,3.91,5.05,24.0,Ambient,Local,100,S03,S04
+P0146,Famotidine 40mg Tablet,Famotidine,Gastrointestinal,Tablet,40mg,N,6.34,10.11,24.0,Ambient,Imported,100,S09,S12
+P0147,Oral Rehydration Salts 20.5g Sachet,Oral Rehydration Salts,Gastrointestinal,Sachet,20.5g,Y,18.14,28.36,36.0,Ambient,Imported,100,S09,S12
+P0148,Zinc Sulfate 20mg Dispersible Tablet,Zinc Sulfate,Gastrointestinal,Dispersible Tablet,20mg,Y,3.38,4.24,36.0,Ambient,Local,100,S10,S02
+P0149,Loperamide 2mg Capsule,Loperamide,Gastrointestinal,Capsule,2mg,Y,3.19,4.14,24.0,Ambient,Local,100,S04,S05
+P0150,Hyoscine Butylbromide 10mg Tablet,Hyoscine Butylbromide,Gastrointestinal,Tablet,10mg,Y,5.05,7.39,36.0,Ambient,Local,100,S08,S01
+P0151,Hyoscine Butylbromide 20mg/ml Injection,Hyoscine Butylbromide,Gastrointestinal,Injection,20mg/ml,Y,37.11,56.19,24.0,Ambient,Local,10,S03,S10
+P0152,Metoclopramide 10mg Tablet,Metoclopramide,Gastrointestinal,Tablet,10mg,N,1.19,1.71,36.0,Ambient,Local,100,S02,S08
+P0153,Metoclopramide 10mg/2ml Injection,Metoclopramide,Gastrointestinal,Injection,10mg/2ml,Y,26.79,34.24,24.0,Ambient,Local,10,S02,S07
+P0154,Ondansetron 4mg Tablet,Ondansetron,Gastrointestinal,Tablet,4mg,Y,7.45,10.32,36.0,Ambient,Local,100,S10,S02
+P0155,Ondansetron 8mg Tablet,Ondansetron,Gastrointestinal,Tablet,8mg,Y,13.0,18.71,24.0,Ambient,Local,100,S03,S02
+P0156,Ondansetron 4mg/2ml Injection,Ondansetron,Gastrointestinal,Injection,4mg/2ml,Y,63.82,81.83,36.0,Ambient,Imported,10,S12,S09
+P0157,Aluminium Hydroxide 320mg/5ml Suspension,Aluminium Hydroxide,Gastrointestinal,Suspension,320mg/5ml,Y,119.98,190.74,18.0,Ambient,Imported,12,S12,S09
+P0158,Lactulose 3.35g/5ml Syrup,Lactulose,Gastrointestinal,Syrup,3.35g/5ml,Y,435.62,567.89,24.0,Ambient,Local,12,S01,S08
+P0159,Bisacodyl 5mg Tablet,Bisacodyl,Gastrointestinal,Tablet,5mg,N,1.92,2.56,24.0,Ambient,Local,100,S08,S06
+P0160,Albendazole 400mg Tablet,Albendazole,Gastrointestinal,Tablet,400mg,Y,12.03,16.8,36.0,Ambient,Local,100,S06,S05
+P0161,Mebendazole 100mg Tablet,Mebendazole,Gastrointestinal,Tablet,100mg,Y,3.84,4.95,36.0,Ambient,Imported,100,S09,S12
+P0162,Mebendazole 500mg Tablet,Mebendazole,Gastrointestinal,Tablet,500mg,Y,6.29,9.94,36.0,Ambient,Local,100,S06,S01
+P0163,Albendazole 200mg/5ml Suspension,Albendazole,Gastrointestinal,Suspension,200mg/5ml,N,93.32,126.27,24.0,Ambient,Local,12,S07,S08
+P0164,Pantoprazole 20mg Tablet,Pantoprazole,Gastrointestinal,Tablet,20mg,Y,8.66,10.9,36.0,Ambient,Local,100,S04,S07
+P0165,Pantoprazole 40mg Tablet,Pantoprazole,Gastrointestinal,Tablet,40mg,Y,14.77,21.37,24.0,Ambient,Imported,100,S09,S12
+P0166,Pantoprazole 40mg Injection,Pantoprazole,Gastrointestinal,Injection,40mg,N,243.32,372.94,24.0,Ambient,Local,10,S07,S10
+P0167,Folic Acid 1mg Tablet,Folic Acid,Vitamins & Supplements,Tablet,1mg,Y,0.84,1.34,24.0,Ambient,Local,100,S07,S03
+P0168,Folic Acid 5mg Tablet,Folic Acid,Vitamins & Supplements,Tablet,5mg,Y,1.18,1.81,36.0,Ambient,Local,100,S06,S10
+P0169,Ferrous Sulfate 200mg Tablet,Ferrous Sulfate,Vitamins & Supplements,Tablet,200mg,Y,0.96,1.29,24.0,Ambient,Local,100,S04,S06
+P0170,Ferrous Sulfate 200mg/5ml Syrup,Ferrous Sulfate,Vitamins & Supplements,Syrup,200mg/5ml,N,114.6,165.81,24.0,Ambient,Local,12,S10,S02
+P0171,Ascorbic Acid 100mg Tablet,Ascorbic Acid,Vitamins & Supplements,Tablet,100mg,N,1.01,1.61,36.0,Ambient,Imported,100,S09,S12
+P0172,Ascorbic Acid 500mg Tablet,Ascorbic Acid,Vitamins & Supplements,Tablet,500mg,Y,1.54,1.94,24.0,Ambient,Local,100,S05,S02
+P0173,Multivitamin Adult Tablet,Multivitamin,Vitamins & Supplements,Tablet,Adult,Y,2.05,2.63,36.0,Ambient,Local,100,S08,S03
+P0174,Multivitamin Paediatric Tablet,Multivitamin,Vitamins & Supplements,Tablet,Paediatric,Y,2.88,4.25,36.0,Ambient,Imported,100,S12,S09
+P0175,Vitamin B Complex Standard Tablet,Vitamin B Complex,Vitamins & Supplements,Tablet,Standard,Y,1.07,1.54,36.0,Ambient,Imported,100,S12,S09
+P0176,"Vitamin A 100,000IU Capsule",Vitamin A,Vitamins & Supplements,Capsule,"100,000IU",Y,6.13,9.42,36.0,Ambient,Local,100,S04,S08
+P0177,"Vitamin A 200,000IU Capsule",Vitamin A,Vitamins & Supplements,Capsule,"200,000IU",Y,8.9,11.22,36.0,Ambient,Local,100,S07,S03
+P0178,Calcium Carbonate 500mg Tablet,Calcium Carbonate,Vitamins & Supplements,Tablet,500mg,N,2.45,3.22,24.0,Ambient,Imported,100,S09,S12
+P0179,Vitamin D3 1000IU Capsule,Vitamin D3,Vitamins & Supplements,Capsule,1000IU,N,8.52,11.84,24.0,Ambient,Imported,100,S09,S12
+P0180,Vitamin D3 50000IU Capsule,Vitamin D3,Vitamins & Supplements,Capsule,50000IU,Y,13.88,21.01,24.0,Ambient,Imported,100,S09,S12
+P0181,Cyanocobalamin 1000mcg/ml Injection,Cyanocobalamin,Vitamins & Supplements,Injection,1000mcg/ml,N,36.81,54.86,36.0,Ambient,Local,10,S01,S04
+P0182,Thiamine 100mg Tablet,Thiamine,Vitamins & Supplements,Tablet,100mg,Y,1.9,2.92,24.0,Ambient,Local,100,S01,S04
+P0183,Pyridoxine 25mg Tablet,Pyridoxine,Vitamins & Supplements,Tablet,25mg,N,1.61,2.33,36.0,Ambient,Local,100,S05,S03
+P0184,Multivitamin Paediatric Syrup,Multivitamin,Vitamins & Supplements,Syrup,Paediatric,Y,192.75,242.36,24.0,Ambient,Imported,12,S09,S12
+P0185,Hydrocortisone 1% Cream,Hydrocortisone,Dermatology & Topical,Cream,1%,Y,81.44,110.46,24.0,Ambient,Local,12,S03,S01
+P0186,Clotrimazole 1% Cream,Clotrimazole,Dermatology & Topical,Cream,1%,N,87.22,119.48,24.0,Ambient,Local,12,S05,S03
+P0187,Betamethasone 0.1% Cream,Betamethasone,Dermatology & Topical,Cream,0.1%,Y,113.77,160.99,36.0,Ambient,Local,12,S07,S03
+P0188,Calamine 15% Lotion,Calamine,Dermatology & Topical,Lotion,15%,Y,96.63,124.61,24.0,Ambient,Local,12,S10,S04
+P0189,Silver Sulfadiazine 1% Cream,Silver Sulfadiazine,Dermatology & Topical,Cream,1%,Y,294.6,465.2,24.0,Ambient,Local,12,S08,S01
+P0190,Miconazole 2% Cream,Miconazole,Dermatology & Topical,Cream,2%,Y,99.11,145.86,24.0,Ambient,Local,12,S06,S01
+P0191,Povidone Iodine 10% 500ml Solution,Povidone Iodine,Dermatology & Topical,Solution,10% 500ml,Y,257.67,342.6,36.0,Ambient,Imported,12,S12,S09
+P0192,Chlorhexidine 5% 500ml Solution,Chlorhexidine,Dermatology & Topical,Solution,5% 500ml,Y,237.84,320.08,36.0,Ambient,Imported,12,S09,S12
+P0193,Benzyl Benzoate 25% Lotion,Benzyl Benzoate,Dermatology & Topical,Lotion,25%,Y,155.47,234.58,36.0,Ambient,Local,12,S02,S10
+P0194,Zinc Oxide 15% Ointment,Zinc Oxide,Dermatology & Topical,Ointment,15%,N,79.61,102.35,24.0,Ambient,Local,12,S01,S06
+P0195,Fusidic Acid 2% Cream,Fusidic Acid,Dermatology & Topical,Cream,2%,Y,342.98,546.21,36.0,Ambient,Local,12,S02,S07
+P0196,Whitfield's Standard Ointment,Whitfield's,Dermatology & Topical,Ointment,Standard,Y,66.92,102.39,24.0,Ambient,Local,12,S02,S10
+P0197,Tetracycline 1% Eye Ointment,Tetracycline,Dermatology & Topical,Eye Ointment,1%,Y,63.81,88.58,24.0,Ambient,Local,12,S10,S01
+P0198,Chloramphenicol 0.5% Eye Drops,Chloramphenicol,Dermatology & Topical,Eye Drops,0.5%,Y,79.94,107.3,24.0,Ambient,Local,10,S02,S05
+P0199,Sodium Chloride 0.9% 500ml Infusion,Sodium Chloride,IV Fluids & Injectables,Infusion,0.9% 500ml,Y,100.68,127.17,24.0,Ambient,Local,12,S04,S03
+P0200,Sodium Chloride 0.9% 1000ml Infusion,Sodium Chloride,IV Fluids & Injectables,Infusion,0.9% 1000ml,Y,157.55,233.89,24.0,Ambient,Local,12,S06,S03
+P0201,Ringer's Lactate 500ml Infusion,Ringer's Lactate,IV Fluids & Injectables,Infusion,500ml,Y,113.98,162.3,24.0,Ambient,Local,12,S07,S06
+P0202,Ringer's Lactate 1000ml Infusion,Ringer's Lactate,IV Fluids & Injectables,Infusion,1000ml,Y,181.44,277.58,36.0,Ambient,Local,12,S07,S04
+P0203,Dextrose 5% 500ml Infusion,Dextrose,IV Fluids & Injectables,Infusion,5% 500ml,Y,106.04,140.93,36.0,Ambient,Local,12,S08,S03
+P0204,Dextrose 10% 500ml Infusion,Dextrose,IV Fluids & Injectables,Infusion,10% 500ml,Y,170.59,249.91,36.0,Ambient,Local,12,S08,S07
+P0205,Dextrose-Saline 500ml Infusion,Dextrose-Saline,IV Fluids & Injectables,Infusion,500ml,Y,115.84,153.74,36.0,Ambient,Local,12,S01,S04
+P0206,Water for Injection 10ml Injection,Water for Injection,IV Fluids & Injectables,Injection,10ml,Y,12.05,18.83,36.0,Ambient,Local,10,S02,S08
+P0207,Adrenaline 1mg/ml Injection,Adrenaline,IV Fluids & Injectables,Injection,1mg/ml,N,58.12,80.34,24.0,Ambient,Local,10,S02,S04
+P0208,Atropine 1mg/ml Injection,Atropine,IV Fluids & Injectables,Injection,1mg/ml,N,37.48,52.01,24.0,Ambient,Imported,10,S09,S12
+P0209,Lidocaine 1% 20ml Injection,Lidocaine,IV Fluids & Injectables,Injection,1% 20ml,Y,54.43,69.65,24.0,Ambient,Imported,10,S09,S12
+P0210,Lidocaine 2% 20ml Injection,Lidocaine,IV Fluids & Injectables,Injection,2% 20ml,Y,80.02,109.74,24.0,Ambient,Local,10,S10,S06
+P0211,Oxytocin 10IU/ml Injection,Oxytocin,IV Fluids & Injectables,Injection,10IU/ml,N,83.86,107.66,24.0,Cold chain,Local,10,S11,S01
+P0212,Diazepam 10mg/2ml Injection,Diazepam,IV Fluids & Injectables,Injection,10mg/2ml,N,46.88,65.39,24.0,Ambient,Local,10,S07,S01
+P0213,Magnesium Sulfate 50% 10ml Injection,Magnesium Sulfate,IV Fluids & Injectables,Injection,50% 10ml,N,94.7,146.88,36.0,Ambient,Imported,10,S12,S09
+P0214,Tranexamic Acid 500mg/5ml Injection,Tranexamic Acid,IV Fluids & Injectables,Injection,500mg/5ml,Y,142.12,185.08,36.0,Ambient,Imported,10,S09,S12
+P0215,Vitamin K 10mg/ml Injection,Vitamin K,IV Fluids & Injectables,Injection,10mg/ml,N,58.96,85.07,36.0,Ambient,Local,10,S01,S04
+P0216,Heparin 5000IU/ml Injection,Heparin,IV Fluids & Injectables,Injection,5000IU/ml,Y,291.36,366.3,36.0,Ambient,Imported,10,S09,S12
+P0217,Tetanus Toxoid 0.5ml Vaccine,Tetanus Toxoid,IV Fluids & Injectables,Vaccine,0.5ml,N,118.52,150.69,24.0,Cold chain,Local,10,S11,S01
+P0218,Hydralazine 20mg Injection,Hydralazine,IV Fluids & Injectables,Injection,20mg,Y,156.2,197.82,24.0,Ambient,Imported,10,S09,S12
+P0219,Ketamine 50mg/ml 10ml Injection,Ketamine,IV Fluids & Injectables,Injection,50mg/ml 10ml,N,187.82,269.22,36.0,Ambient,Imported,10,S09,S12
+P0220,Promethazine 25mg/ml Injection,Promethazine,IV Fluids & Injectables,Injection,25mg/ml,Y,42.18,54.82,36.0,Ambient,Local,10,S07,S08
+P0221,Misoprostol 200mcg Tablet,Misoprostol,Maternal & Reproductive Health,Tablet,200mcg,N,57.68,86.13,36.0,Ambient,Local,100,S06,S04
+P0222,Combined Oral Contraceptive 30mcg/150mcg Tablet,Combined Oral Contraceptive,Maternal & Reproductive Health,Tablet,30mcg/150mcg,N,64.15,82.05,36.0,Ambient,Imported,100,S12,S09
+P0223,Levonorgestrel 1.5mg Tablet,Levonorgestrel,Maternal & Reproductive Health,Tablet,1.5mg,Y,86.6,125.78,36.0,Ambient,Local,100,S04,S03
+P0224,Medroxyprogesterone 150mg/ml Injection,Medroxyprogesterone,Maternal & Reproductive Health,Injection,150mg/ml,Y,114.25,159.57,24.0,Ambient,Local,10,S08,S05
+P0225,Ergometrine 0.5mg/ml Injection,Ergometrine,Maternal & Reproductive Health,Injection,0.5mg/ml,N,70.62,98.49,36.0,Cold chain,Local,10,S11,S01
+P0226,Progestogen-Only Pill 0.03mg Tablet,Progestogen-Only Pill,Maternal & Reproductive Health,Tablet,0.03mg,Y,52.43,73.64,36.0,Ambient,Local,100,S07,S06
+P0227,Clomifene 50mg Tablet,Clomifene,Maternal & Reproductive Health,Tablet,50mg,Y,26.26,35.27,24.0,Ambient,Imported,100,S12,S09
+P0228,Fluconazole 50mg Capsule,Fluconazole,Antifungals & Antiparasitics,Capsule,50mg,N,26.49,38.68,36.0,Ambient,Local,100,S01,S03
+P0229,Fluconazole 150mg Capsule,Fluconazole,Antifungals & Antiparasitics,Capsule,150mg,N,39.97,51.68,36.0,Ambient,Local,100,S04,S07
+P0230,Fluconazole 200mg Capsule,Fluconazole,Antifungals & Antiparasitics,Capsule,200mg,Y,51.71,71.45,24.0,Ambient,Local,100,S02,S01
+P0231,"Nystatin 100,000IU/ml Oral Drops",Nystatin,Antifungals & Antiparasitics,Oral Drops,"100,000IU/ml",N,225.98,342.24,24.0,Ambient,Local,10,S01,S08
+P0232,Ivermectin 3mg Tablet,Ivermectin,Antifungals & Antiparasitics,Tablet,3mg,Y,8.11,12.3,36.0,Ambient,Local,100,S04,S10
+P0233,Praziquantel 600mg Tablet,Praziquantel,Antifungals & Antiparasitics,Tablet,600mg,N,31.13,39.02,36.0,Ambient,Local,100,S02,S10
+P0234,Griseofulvin 125mg Tablet,Griseofulvin,Antifungals & Antiparasitics,Tablet,125mg,N,8.95,12.11,36.0,Ambient,Local,100,S02,S03
+P0235,Griseofulvin 500mg Tablet,Griseofulvin,Antifungals & Antiparasitics,Tablet,500mg,Y,14.6,19.59,36.0,Ambient,Imported,100,S09,S12
+P0236,Ketoconazole 200mg Tablet,Ketoconazole,Antifungals & Antiparasitics,Tablet,200mg,Y,10.66,14.09,24.0,Ambient,Local,100,S05,S04
+P0237,Tinidazole 500mg Tablet,Tinidazole,Antifungals & Antiparasitics,Tablet,500mg,N,6.53,10.3,36.0,Ambient,Imported,100,S09,S12
+P0238,Carbamazepine 100mg Tablet,Carbamazepine,Neurology & Mental Health,Tablet,100mg,Y,3.02,4.32,36.0,Ambient,Imported,100,S09,S12
+P0239,Carbamazepine 200mg Tablet,Carbamazepine,Neurology & Mental Health,Tablet,200mg,N,4.32,5.75,36.0,Ambient,Imported,100,S12,S09
+P0240,Phenytoin 100mg Capsule,Phenytoin,Neurology & Mental Health,Capsule,100mg,N,4.32,5.51,36.0,Ambient,Local,100,S02,S08
+P0241,Sodium Valproate 200mg Tablet,Sodium Valproate,Neurology & Mental Health,Tablet,200mg,N,6.48,9.77,36.0,Ambient,Local,100,S06,S07
+P0242,Sodium Valproate 500mg Tablet,Sodium Valproate,Neurology & Mental Health,Tablet,500mg,N,10.69,16.33,24.0,Ambient,Local,100,S01,S08
+P0243,Phenobarbital 30mg Tablet,Phenobarbital,Neurology & Mental Health,Tablet,30mg,Y,3.21,4.73,36.0,Ambient,Local,100,S10,S01
+P0244,Phenobarbital 60mg Tablet,Phenobarbital,Neurology & Mental Health,Tablet,60mg,Y,4.4,6.2,36.0,Ambient,Local,100,S02,S07
+P0245,Amitriptyline 10mg Tablet,Amitriptyline,Neurology & Mental Health,Tablet,10mg,Y,1.48,1.93,24.0,Ambient,Local,100,S05,S04
+P0246,Amitriptyline 25mg Tablet,Amitriptyline,Neurology & Mental Health,Tablet,25mg,N,2.25,3.15,36.0,Ambient,Local,100,S02,S08
+P0247,Fluoxetine 20mg Capsule,Fluoxetine,Neurology & Mental Health,Capsule,20mg,N,6.44,8.51,24.0,Ambient,Local,100,S02,S01
+P0248,Haloperidol 1.5mg Tablet,Haloperidol,Neurology & Mental Health,Tablet,1.5mg,Y,3.13,4.03,36.0,Ambient,Local,100,S04,S01
+P0249,Haloperidol 5mg Tablet,Haloperidol,Neurology & Mental Health,Tablet,5mg,N,4.57,7.08,24.0,Ambient,Local,100,S03,S04
+P0250,Chlorpromazine 25mg Tablet,Chlorpromazine,Neurology & Mental Health,Tablet,25mg,Y,2.94,3.9,36.0,Ambient,Local,100,S06,S01
+P0251,Chlorpromazine 100mg Tablet,Chlorpromazine,Neurology & Mental Health,Tablet,100mg,N,4.47,6.88,24.0,Ambient,Local,100,S03,S02
+P0252,Diazepam 2mg Tablet,Diazepam,Neurology & Mental Health,Tablet,2mg,Y,2.06,3.14,24.0,Ambient,Local,100,S06,S03
+P0253,Diazepam 5mg Tablet,Diazepam,Neurology & Mental Health,Tablet,5mg,Y,2.94,3.8,36.0,Ambient,Imported,100,S09,S12
+P0254,Risperidone 2mg Tablet,Risperidone,Neurology & Mental Health,Tablet,2mg,N,10.14,13.35,24.0,Ambient,Imported,100,S12,S09

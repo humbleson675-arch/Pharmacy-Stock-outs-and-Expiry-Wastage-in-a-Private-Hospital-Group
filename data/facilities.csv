@@ -1,0 +1,7 @@
+facility_id,facility_name,facility_type,county,bed_capacity,opened_year
+F01,Nairobi Central Hospital,Referral Hospital,Nairobi,250,2009
+F02,Westlands Medical Centre,Hospital,Nairobi,120,2014
+F03,Mombasa Coast Hospital,Hospital,Mombasa,150,2012
+F04,Kisumu Lakeside Hospital,Hospital,Kisumu,130,2016
+F05,Nakuru Rift Clinic,Clinic,Nakuru,40,2019
+F06,Eldoret Highlands Clinic,Clinic,Uasin Gishu,45,2021

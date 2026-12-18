@@ -1,0 +1,13 @@
+supplier_id,supplier_name,region,supplier_type,promised_lead_time_days,payment_terms_days,cold_chain_capable,year_onboarded
+S01,Kenya Medical Supplies Distributors Ltd,Nairobi,Local distributor,3,30,N,2010
+S02,Pwani Pharma Wholesalers,Mombasa,Local distributor,4,30,N,2013
+S03,Lakeview Health Supplies,Kisumu,Local distributor,4,45,N,2015
+S04,Rift Valley Medical Traders,Nakuru,Local distributor,5,30,N,2017
+S05,EastAfrica Generics Ltd,Nairobi,Manufacturer,5,60,N,2012
+S06,Savannah Pharma Distributors,Nairobi,Local distributor,3,30,N,2014
+S07,Highland Drug Agencies,Unknown,Local distributor,6,30,N,2018
+S08,Mombasa Coast Healthcare Supplies,Mombasa,Local distributor,4,45,N,2016
+S09,Continental Pharma Imports,Nairobi,Regional importer,10,60,N,2011
+S10,Great Lakes Medical Wholesalers,Kisumu,Local distributor,6,30,N,2019
+S11,Nairobi Cold Chain Logistics Ltd,Nairobi,Specialist cold chain,2,30,Y,2020
+S12,Indus Pharma Exports,Regional (Asia),Regional importer,12,90,N,2021

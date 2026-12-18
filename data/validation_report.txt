@@ -1,0 +1,32 @@
+VALIDATION REPORT (checks run on the clean tables, before data-quality issues are injected)
+==========================================================================================
+Period: 2024-12-01 to 2026-11-30  (730 days)   Pharmacies (facility x product): 1103
+Rows -> facilities 6, products 254, suppliers 12, dispensing 99604, purchase_orders 9289, stock_snapshots 115815, write_offs 1259, unfulfilled_requests 5137
+
+1. Stock reconciliation (units, all pharmacies):  opening + received - dispensed - written off = closing
+   65,184 + 1,367,735 - 1,326,432 - 16,034 = 90,453   |   simulated closing stock = 90,453   -> PASS
+2. Deliveries never before order date: PASS
+3. No negative snapshot stock: PASS
+4. Unit price above unit cost for every product: PASS
+5. Dispensing total_amount = quantity x unit price: PASS
+
+HEADLINE PATTERNS (are the intended business patterns visible?)
+   Share of requested units that could NOT be dispensed (true): 5.80%
+   Pharmacy-days with demand but zero stock (true): 0.98% of all pharmacy-days
+   Weekly snapshots showing zero stock: 4.42%
+   Expired stock written off: KES 353,008  = 1.13% of purchases (KES 31,267,687)
+   Write-off value by reason (KES): Expired: 353,008, Stock count variance: 63,315, Damaged on receipt: 51,678, Cold chain failure: 20,376, Supplier recall (quality): 3,459
+   Supplier performance (delay vs promised date, fill rate):
+      S01: orders   916  avg delay  0.84 d  late   22%  fill 99.0%
+      S02: orders   880  avg delay  1.05 d  late   22%  fill 98.0%
+      S03: orders   623  avg delay  0.95 d  late   22%  fill 98.0%
+      S04: orders  1155  avg delay  4.76 d  late   76%  fill 96.0%
+      S05: orders   594  avg delay  0.64 d  late   15%  fill 99.0%
+      S06: orders   936  avg delay  0.69 d  late   16%  fill 100.0%
+      S07: orders   687  avg delay  5.24 d  late   79%  fill 96.0%
+      S08: orders   909  avg delay  0.73 d  late   20%  fill 99.0%
+      S09: orders   826  avg delay  1.30 d  late   29%  fill 99.0%
+      S10: orders   692  avg delay  4.00 d  late   71%  fill 85.0%
+      S11: orders   140  avg delay  0.69 d  late   17%  fill 100.0%
+      S12: orders   717  avg delay  2.30 d  late   44%  fill 98.0%
+   Antimalarial units dispensed per month at Kisumu (shows seasonality): 24-12:1309, 25-01:1131, 25-02:1086, 25-03:1093, 25-04:1819, 25-05:2375, 25-06:1859, 25-07:1424, 25-08:972, 25-09:1124, 25-10:1616, 25-11:2062, 25-12:1609, 26-01:1029, 26-02:1169, 26-03:1342, 26-04:2236, 26-05:2364, 26-06:2025, 26-07:1301, 26-08:1423, 26-09:1315, 26-10:1922, 26-11:2101
